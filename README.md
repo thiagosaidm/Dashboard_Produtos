@@ -20,15 +20,7 @@ O objetivo do projeto foi transformar dados brutos do mercado de smartwatches em
 
 - SQL  
   Desenvolvimento de consultas analíticas, agregações, segmentações e métricas de negócio.
-
-# 📂 SQL Queries
-As consultas SQL utilizadas no projeto estão disponíveis na pasta `/sql`, contendo queries analíticas para:
-- KPIs
-- segmentação de mercado
-- ranking de produtos
-- análise de preços
-- inteligência de mercado
-
+  
 - Power Query  
   Processo de ETL e modelagem dos dados:
   - padronização
@@ -37,6 +29,16 @@ As consultas SQL utilizadas no projeto estão disponíveis na pasta `/sql`, cont
 
 - Power BI  
   Construção do dashboard interativo e visualização estratégica dos dados.
+
+## 📂 SQL Queries
+As consultas SQL utilizadas no projeto estão disponíveis na pasta `/sql`, contendo queries analíticas para:
+- KPIs
+- segmentação de mercado
+- ranking de produtos
+- análise de preços
+- inteligência de mercado
+
+
 
 ---
 
