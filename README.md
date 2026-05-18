@@ -76,6 +76,7 @@ Transformação dos dados utilizando Power Query:
 - tratamento de valores inconsistentes
 - padronização de colunas
 - modelagem para consumo analítico
+- Conversão de moeda de USD para Real
 
 ---
 
